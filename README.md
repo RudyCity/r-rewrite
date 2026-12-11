@@ -4,9 +4,9 @@
 
 <p align="center">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green?style=flat-square"></a>
-  <img alt="Skill version 2.6.0" src="https://img.shields.io/badge/skill-v2.6.0-blue?style=flat-square">
+  <img alt="Skill version 2.7.0" src="https://img.shields.io/badge/skill-v2.7.0-blue?style=flat-square">
   <img alt="Format: Agent Skill (SKILL.md)" src="https://img.shields.io/badge/format-Agent%20Skill-lightgrey?style=flat-square">
-  <img alt="15 graded eval iterations" src="https://img.shields.io/badge/eval_iterations-15-orange?style=flat-square">
+  <img alt="16 graded eval iterations" src="https://img.shields.io/badge/eval_iterations-16-orange?style=flat-square">
 </p>
 
 `r-rewrite` is an [Agent Skill](https://agentskills.io) that breaks the default coding-agent habit of producing the smallest diff that compiles. When the root cause is structural — duplicated implementations, god-modules, legacy paths kept alive by inertia, the same bug recurring because the design invites it — the skill forbids another patch, forces a clean-slate replacement, and then demands quantitative proof that the replacement is better.
